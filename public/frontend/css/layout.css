@@ -1,0 +1,62 @@
+:root {
+--font-color-base: #000;
+--font-color-base-white:#fff;
+--font-color-secondary: #FF9900;
+--font-color-hover: #8A20AF;
+--body-font-color-base: #585858;
+--font-color-accent: #585858;
+--font-family--core:"Assistant", sans-serif;
+--font-family--accent:"Bayon", sans-serif;
+--body-color-accent: #8A20AF;
+--spacing-02: 2rem;
+--spacing-04: 4rem;
+--spacing-06: 6rem;
+--spacing-07: 7rem;
+--spacing-08: 8rem;
+--spacing-10: 10rem;
+--spacing-12: 12rem;
+--spacing-14: 14rem;
+--spacing-16: 16rem;
+--spacing-18: 18rem;
+--spacing-20: 20rem;
+--spacing-24: 24rem;
+--spacing-25: 25rem;
+--spacing-26: 26rem;
+--spacing-32: 32rem;
+--spacing-35: 35rem;
+--spacing-40: 40rem;
+--spacing-48: 48rem;
+--spacing-56: 56rem;
+--spacing-60: 60rem;
+--spacing-64: 64rem;
+--spacing-72: 72rem;
+--spacing-80: 80rem;
+--spacing-90: 90rem;
+--spacing-120: 120rem;
+--spacing-140: 140rem;
+--spacing-160: 160rem;
+--spacing-200: 200rem;
+--spacing-220: 220rem;
+--header-height: 130rem;
+--header-height-medium: 100rem;
+--header-height-small: 50rem;
+--font-size-base: 16rem;
+--link-font-size-01: 13rem;
+--link-font-size-02: 14rem;
+--link-font-size-03: 16rem;
+--link-font-size-04: 18rem;
+--link-text-transform: uppercase;
+--link-letter-spacing: 0.26rem;
+--link-font-weight: 400;
+--font-case-base: uppercase;
+}
+
+
+@media(max-width:1599px){
+:root{--link-font-size-04:14rem;}
+}
+
+@media(max-width:991px){
+:root{--header-height-medium:80rem;}
+
+}

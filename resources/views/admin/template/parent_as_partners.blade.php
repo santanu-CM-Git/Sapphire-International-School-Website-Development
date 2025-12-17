@@ -1,0 +1,93 @@
+<div class="container mt-4">
+
+    {{-- <form method="POST" action="#" enctype="multipart/form-data">
+        @csrf --}}
+
+        <div class="accordion" id="pageContentAccordion">
+
+            {{-- 1. Banner Section (banner2)--}}
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingBanner">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapse1" aria-expanded="true" aria-controls="collapse1">
+                        Banner Section
+                    </button>
+                </h2>
+                <div id="collapse1" class="accordion-collapse collapse show" aria-labelledby="headingBanner" data-bs-parent="#pageContentAccordion">
+                    <div class="accordion-body">
+                        @include('admin.template.partial.wizard.banner2',['parametar'=>'parent_partners_banner', 'page' => $page ?? null])
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="content">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapse2" aria-expanded="true" aria-controls="collapse2">
+                        Content
+                    </button>
+                </h2>
+                <div id="collapse2" class="accordion-collapse collapse show" aria-labelledby="headingBanner" data-bs-parent="#pageContentAccordion">
+                    <div class="accordion-body">
+                        @include('admin.template.partial.wizard.content_box_3',['parametar'=>'parent_partners_content_box_3', 'page' => $page ?? null])
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="content-grid">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapse3" aria-expanded="true" aria-controls="collapse3">
+                        Content Grid
+                    </button>
+                </h2>
+                <div id="collapse3" class="accordion-collapse collapse show" aria-labelledby="headingBanner" data-bs-parent="#pageContentAccordion">
+                    <div class="accordion-body">
+                        @include('admin.template.partial.wizard.image_content_grid',['parametar'=>'parent_partners_content_grid', 'page' => $page ?? null])
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="content-grid">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapse4" aria-expanded="true" aria-controls="collapse4">
+                        Image Content Grid
+                    </button>
+                </h2>
+                <div id="collapse4" class="accordion-collapse collapse show" aria-labelledby="headingBanner" data-bs-parent="#pageContentAccordion">
+                    <div class="accordion-body">
+                        @include('admin.template.partial.wizard.image_content_grid',['parametar'=>'parent_partners_image_content_grid', 'page' => $page ?? null])
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="content-grid">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapse5" aria-expanded="true" aria-controls="collapse5">
+                        Content
+                    </button>
+                </h2>
+                <div id="collapse5" class="accordion-collapse collapse show" aria-labelledby="headingBanner" data-bs-parent="#pageContentAccordion">
+                    <div class="accordion-body">
+                        @include('admin.template.partial.wizard.points_box',['parametar'=>'parent_partners_point_box', 'page' => $page ?? null])
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="content-grid">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapse6" aria-expanded="true" aria-controls="collapse6">
+                        Collaboration
+                    </button>
+                </h2>
+                <div id="collapse6" class="accordion-collapse collapse show" aria-labelledby="headingBanner" data-bs-parent="#pageContentAccordion">
+                    <div class="accordion-body">
+                        @include('admin.template.partial.wizard.collaboration',['parametar'=>'parent_partners_collaboration', 'page' => $page ?? null])
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    {{-- </form> --}}
+
+</div>
