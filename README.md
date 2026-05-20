@@ -399,8 +399,3 @@ GET /admin/page/{id}/edit
 
 This architecture keeps **one codebase** and **one admin** for three school websites while allowing each campus to maintain its own pages, navigation, and branding.
 
----
-
-## License
-
-Application code follows the project’s license terms. Laravel framework components remain under the [MIT license](https://opensource.org/licenses/MIT).
